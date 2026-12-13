@@ -1,0 +1,8 @@
+name = "aniplex-wiki"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "aniplex-wiki"
+database_id = "填你自己的 D1 database_id"
